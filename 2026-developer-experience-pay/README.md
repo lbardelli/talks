@@ -16,3 +16,5 @@ Delivering software and delivering value are two different things. This talk is 
 6. **Metrics proving value.** Connect engineering signals to outcomes, and drop vanity metrics.
 
 > Are you building a product, or are you just writing code?
+
+The figures in the examples are illustrative.
