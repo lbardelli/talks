@@ -8,7 +8,7 @@ What I have said on stage about platforms, developer experience and the money be
 
 Platform Engineering and Developer Experience Summit, London, 21 October 2026. How to turn engineering effort into business value.
 
-Slides coming · [Summary](2026-developer-experience-pay) · [Speaker page](https://www.iqpc.com/events-platform-engineering-summit/speakers/leo-bardelli)
+**[Slides](2026-developer-experience-pay/slides.pdf)** · [Speaker script](2026-developer-experience-pay/speaker-script.pdf) · [Summary](2026-developer-experience-pay) · [Speaker page](https://www.iqpc.com/events-platform-engineering-summit/speakers/leo-bardelli)
 
 ## Serving Our Own
 
@@ -16,7 +16,7 @@ Slides coming · [Summary](2026-developer-experience-pay) · [Speaker page](http
 
 ProductWorld, Opatija, 9 May 2025. Tech products for internal business units, in a company of 190,000 people.
 
-Slides coming · [Summary](2025-serving-our-own) · [2025 programme](https://www.productworld.eu/2025/index.html)
+**[Slides](2025-serving-our-own/slides.pdf)** · [Summary](2025-serving-our-own) · [2025 programme](https://www.productworld.eu/2025/index.html)
 
 ## Panels
 

@@ -1,13 +1,18 @@
-<img src="cover.png" width="400" alt="Making the Developer Experience Pay">
+<a href="slides.pdf"><img src="cover.png" width="400" alt="Making the Developer Experience Pay"></a>
 
 # Making the Developer Experience Pay: Turning Engineering Effort into Business Value
 
-Platform Engineering and Developer Experience Summit, London, 21 October 2026. [Speaker page](https://www.iqpc.com/events-platform-engineering-summit/speakers/leo-bardelli)
+**[Slides](slides.pdf)** (28 pages) · **[Speaker script](speaker-script.pdf)** (the full talk, slide by slide) · [Speaker page](https://www.iqpc.com/events-platform-engineering-summit/speakers/leo-bardelli)
 
-Work on developer experience is easier to fund when it is shaped and measured to meet financial targets.
+Platform Engineering and Developer Experience Summit, London, 21 October 2026.
 
-- Turn developer experience gains into outcomes the business will fund.
-- Measure value through delivery, stability and cost.
-- Balance new ideas with what the budget allows.
+Delivering software and delivering value are two different things. This talk is about treating internal platforms as products, and pitching them in the language of the board.
 
-Slides coming.
+1. **The alignment disconnect.** Engineers talk about velocity. The CFO listens for costs and margins.
+2. **Finding the value zone.** Only fund work where customers, UX, technology and business overlap.
+3. **Translating code to cash.** The same technology needs a different conversation with each executive.
+4. **Pitching internal tools.** Present the request as a business experiment, with a baseline and a result.
+5. **Platform go-to-market.** Developers are your customers, and adoption has to be earned.
+6. **Metrics proving value.** Connect engineering signals to outcomes, and drop vanity metrics.
+
+> Are you building a product, or are you just writing code?
